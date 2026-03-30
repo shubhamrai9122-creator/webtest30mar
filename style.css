@@ -1,0 +1,175 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#s1{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+#a {
+    color: white;
+    position: relative;
+    animation-name: myAnimation;
+    animation-iteration-count: infinite;
+    animation-duration: 20s;
+    animation-direction: alternate-reverse;
+    /* background-color: rgb(41, 217, 217); */
+    animation-timing-function: ease;
+}
+@keyframes myAnimation {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:1000px; top:0px;}
+  50%  {background-color:blue; left:200px; top:0px;}
+  75%  {background-color:green; left:0px; top:0px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+#b{
+    display: flex;
+}
+#codingblocks{
+    width: 700px;
+
+}
+#B{
+    display: flex;
+    /* background-color: blue; */
+    width: 750px;
+}
+#BB{
+    display: flex;
+    gap: 80px;
+    position: relative;
+    top: 70px;
+}
+#BB a{
+    /* background-color: rgb(215, 38, 38); */
+    text-decoration: none;
+   height: 15px;
+   color: white;
+}
+#BC{
+    /* background-color: darkgreen; */
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#BD{
+    height: 50px;
+    width: 100px;
+    background-color: red;
+    color: white;
+}
+#BD:hover{
+    background-color: orange;
+}
+#c{
+    display: flex;
+    background-color: darkorange;
+    position: sticky;
+}
+#SS{
+    height: 20px;
+    width: 700px;
+    background-color: rgb(42, 40, 188);
+}
+#SSH{
+    display: flex;
+    gap: 90px;
+    
+    
+}
+#SSH a{
+    text-decoration: none;
+    color: white;
+}
+#RR{
+    height: 500px;
+    width: 1450px;
+}
+#SSS{
+     width: 1450px;
+}
+#s2{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#SEC{
+   height: 500px;
+   width: 1000px;
+   background-color: crimson;
+   display: flex;
+   flex-direction: column;
+}
+#SEC1{
+    display: flex;
+   gap: 400px;
+}
+#SECC{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec2{
+    background-color: chartreuse;
+    height: 400px;
+    display: flex;
+    gap: 50px;
+    
+}
+#pl{
+    height: 200px;
+    width: 200px;
+    background-color: cornflowerblue;
+    position: relative;
+    top: 60px;
+    left: 40px;
+    color: white;
+}
+#jk{
+    height: 200px;
+    width: 200px;
+    background-color: cornflowerblue;
+    position: relative;
+    top: 60px;
+    left: 40px;
+    color: white;
+}
+#gh{
+    height: 200px;
+    width: 200px;
+    background-color: cornflowerblue;
+    position: relative;
+    top: 60px;
+    left: 40px;
+    color: white;
+}
+#bn{
+    height: 200px;
+    width: 200px;
+    background-color: cornflowerblue;
+    position: relative;
+    top: 60px;
+    left: 40px;
+    color: white;
+}
+#SECC{
+    color: white;
+}
+#mkd{
+    color: white;
+}
+
+
+
+
+
+
+
+
+
